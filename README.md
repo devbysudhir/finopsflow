@@ -1,2 +1,1 @@
-# data-contract-enforcer
-data contract enforcement whit YAML contracts, a FastAPI registry, and a Python CLI that checks SQL schema changes in GitHub actions.
+FinOpsFlow: mock AWS and Azure billing normalized to a FOCUS schema with Python, DuckDB and dbt.
