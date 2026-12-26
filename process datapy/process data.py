@@ -4,3 +4,4 @@ data = pd.DataFrame({'provider': ['AWS', 'Azure', 'GCP'], 'cost': [100, 200, 150
 conn = duckdb.connect()
 conn.register('data', data)
 conn.execute("COPY (SELECT * FROM data) TO 'billing_data.parquet' (FORMAT PARQUET);")
+print ("Data process and saved to parquest")
