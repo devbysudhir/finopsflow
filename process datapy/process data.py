@@ -8,3 +8,6 @@ conn.execute("COPY (SELECT * FROM data) TO 'billing_data.parquet' (FORMAT PARQUE
 print ("Data process and saved to parquest")
 #TODO: Add detailed logging for data pipeline
 print("Data processing complete, proceeding to save oarquest")
+# ── Total cost calculation using DuckDB ────────────────────────
+total_cost = conn.execute("SELECT SUM(cost) AS total FROM data").fetchone()[0]
+print(f"Total cloud cost: ${total_cost}")
